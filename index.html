@@ -1,11 +1,22 @@
 <!doctype html>
-<html lang="ja" data-motion="off">
+<html lang="ja">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
       content="Webサイト、サムネイル、映像素材、Discordサーバー制作を手がけるKaNのポートフォリオ。"
+    />
+    <link rel="canonical" href="https://portfolio.kan-official.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="KaN — Portfolio" />
+    <meta
+      property="og:description"
+      content="Webサイト、サムネイル、映像素材、Discordサーバー制作を手がけるKaNのポートフォリオ。"
+    />
+    <meta
+      property="og:image"
+      content="https://portfolio.kan-official.com/assets/hero-kan-metal.png"
     />
     <title>KaN — Portfolio</title>
     <link rel="icon" href="assets/favicon.ico" sizes="any" />
@@ -25,17 +36,15 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Manrope:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Kurenaido&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="design.css?v=20261122-3" />
-    <script src="script.js?v=20261122-2" defer></script>
+    <link rel="stylesheet" href="design.css" />
+    <script src="script.js" defer></script>
   </head>
   <body>
-    <div class="page-transition" aria-hidden="true"></div>
-    <div class="grain" aria-hidden="true"></div>
     <header>
-      <a class="logo" href="#top"><b>KaN</b></a>
+      <a class="logo" href="#top" aria-label="KaN トップへ">KaN</a>
       <button
         class="menu"
         aria-expanded="false"
@@ -63,19 +72,35 @@
 
     <main>
       <section class="hero" id="top">
-        <img
-          class="hero-image"
-          src="assets/hero-kan-metal.png?v=20261203-1"
-          alt=""
-          aria-hidden="true"
-        />
+        <div class="hero-copy">
+          <p class="hero-kicker">KaN's Portfolio</p>
+          <h1>
+            <span>Webやサムネイル、ポスター制作</span>
+            <span>その他システムの開発</span>
+          </h1>
+          <p class="hero-description">
+            eスポーツチームや個人活動者に向けて、Webサイト、サムネイル、映像素材、Discordサーバーを制作しています。
+          </p>
+          <div class="hero-actions">
+            <a class="button-primary" href="#works">Web制作を見る</a>
+            <a class="button-text" href="#request">ご依頼について</a>
+          </div>
+        </div>
+        <div class="hero-work">
+          <img
+            src="assets/site-weiser.png"
+            alt="制作実績 Weiser Osaka公式サイト"
+            fetchpriority="high"
+          />
+          <div class="hero-work-caption">
+            <span>Web制作実績</span><strong>Weiser Osaka</strong>
+          </div>
+        </div>
       </section>
 
       <section class="single-section about-section" id="about">
         <div class="single-heading">
-          <p class="label">プロフィール</p>
           <h2>KaNについて</h2>
-          <p>Web Design / Visual Design / Community Setup</p>
         </div>
         <div class="about-detail">
           <div>
@@ -125,28 +150,158 @@
           </div>
         </div>
         <div class="home-skills" aria-labelledby="skillsTitle">
-          <div class="home-skills__head"><h2 id="skillsTitle">SKILLS</h2></div>
-          <dl>
-            <div>
-              <dt>Programming</dt>
+          <div class="home-skills__head">
+            <h2 id="skillsTitle">使用ツール・スキル</h2>
+          </div>
+          <dl class="skills-list">
+            <div class="skill-group">
+              <dt>プログラミング</dt>
               <dd>
-                HTML、CSS、JavaScript、Python、C、C++（勉強中）、Java（今後勉強予定）
+                <ul class="skill-tags">
+                  <li>
+                    <img
+                      src="assets/icons/html5.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                      loading="lazy"
+                    /><span>HTML</span>
+                  </li>
+                  <li>
+                    <img
+                      src="assets/icons/css3.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                      loading="lazy"
+                    /><span>CSS</span>
+                  </li>
+                  <li>
+                    <img
+                      src="assets/icons/javascript.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                      loading="lazy"
+                    /><span>JavaScript</span>
+                  </li>
+                  <li>
+                    <img
+                      src="assets/icons/python.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                      loading="lazy"
+                    /><span>Python</span>
+                  </li>
+                  <li>
+                    <img
+                      src="assets/icons/c.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                      loading="lazy"
+                    /><span>C</span>
+                  </li>
+                  <li>
+                    <img
+                      src="assets/icons/cplusplus.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                      loading="lazy"
+                    /><span>C++</span>
+                  </li>
+                  <li>
+                    <img
+                      src="assets/icons/java.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                      loading="lazy"
+                    /><span>Java（勉強中）</span>
+                  </li>
+                </ul>
               </dd>
             </div>
-            <div>
-              <dt>Thumbnail / Video Editing</dt>
+            <div class="skill-group">
+              <dt>デザイン・映像・3D制作</dt>
               <dd>
-                CLIP STUDIO、Filmora13、Photoshop（練習中）、Premiere
-                Pro（練習中）
+                <ul class="skill-tags">
+                  <li class="skill-tag-clip-studio">
+                    <img
+                      src="assets/icons/clip-studio-paint.png"
+                      alt=""
+                      width="36"
+                      height="36"
+                      loading="lazy"
+                    /><span>CLIP STUDIO</span>
+                  </li>
+                  <li>
+                    <img
+                      src="assets/icons/filmora.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                      loading="lazy"
+                    /><span>Filmora13</span>
+                  </li>
+                  <li>
+                    <img
+                      src="assets/icons/photoshop.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                      loading="lazy"
+                    /><span>Photoshop（練習中）</span>
+                  </li>
+                  <li>
+                    <img
+                      src="assets/icons/premierepro.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                      loading="lazy"
+                    /><span>Premiere Pro（練習中）</span>
+                  </li>
+                  <li>
+                    <img
+                      src="assets/icons/blender.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                      loading="lazy"
+                    /><span>Blender</span>
+                  </li>
+                </ul>
+                <p class="skill-brand-credit">CLIP STUDIO PAINTロゴ　画像提供：セルシス</p>
               </dd>
             </div>
-            <div>
+            <div class="skill-group">
               <dt>Discord</dt>
               <dd>
-                コミュニティサーバー構築、Bot導入<small
-                  >※現在Botの制作は行っておりません。（特別な場合を除く）</small
-                >
+                <ul class="skill-tags">
+                  <li>
+                    <img
+                      src="assets/icons/discord.svg"
+                      alt=""
+                      width="24"
+                      height="18"
+                    /><span>コミュニティサーバー構築</span>
+                  </li>
+                  <li>
+                    <img
+                      src="assets/icons/discord.svg"
+                      alt=""
+                      width="24"
+                      height="18"
+                    /><span>Bot導入</span>
+                  </li>
+                </ul>
               </dd>
+              <p class="skill-note">
+                ※現在Botの制作は行っておりません。（特別な場合を除く）
+              </p>
             </div>
           </dl>
         </div>
@@ -154,7 +309,6 @@
 
       <section class="single-section thumbnail-section" id="thumbnail">
         <div class="single-heading">
-          <p class="label">サムネイル制作実績</p>
           <h2>サムネイル</h2>
           <p>配信・動画の入口となる一枚。視認性を意識し作成します。</p>
         </div>
@@ -346,12 +500,6 @@
             <div>
               <h2>Web制作</h2>
             </div>
-            <div class="filters" role="group" aria-label="作品カテゴリ">
-              <button class="active" data-filter="all" aria-pressed="true">
-                すべて
-              </button>
-              <button data-filter="web" aria-pressed="false">Web</button>
-            </div>
           </div>
           <div class="grid">
             <article class="work" data-type="web">
@@ -363,7 +511,8 @@
                 ><img
                   src="assets/site-weiser.png"
                   alt="Weiser Osaka公式サイトのスクリーンショット"
-                /><span>OPEN SITE ↗</span></a
+                  loading="lazy"
+                /><span>OPEN SITE</span></a
               >
               <div class="meta">
                 <div>
@@ -384,7 +533,8 @@
                 ><img
                   src="assets/site-realize-summit.png"
                   alt="Realize Summit公式サイトのスクリーンショット"
-                /><span>OPEN SITE ↗</span></a
+                  loading="lazy"
+                /><span>OPEN SITE</span></a
               >
               <div class="meta">
                 <div>
@@ -403,7 +553,8 @@
                 ><img
                   src="assets/site-z3ct.png"
                   alt="Z3ct esports公式サイトのスクリーンショット"
-                /><span>OPEN SITE ↗</span></a
+                  loading="lazy"
+                /><span>OPEN SITE</span></a
               >
               <div class="meta">
                 <div>
@@ -422,7 +573,8 @@
                 ><img
                   src="assets/site-teamly.png"
                   alt="Teamly公式サイトのスクリーンショット"
-                /><span>OPEN SITE ↗</span></a
+                  loading="lazy"
+                /><span>OPEN SITE</span></a
               >
               <div class="meta">
                 <div>
@@ -443,7 +595,8 @@
                 ><img
                   src="assets/site-kotae.png"
                   alt="Kotae公式サイトのスクリーンショット"
-                /><span>OPEN SITE ↗</span></a
+                  loading="lazy"
+                /><span>OPEN SITE</span></a
               >
               <div class="meta">
                 <div>
@@ -464,7 +617,8 @@
                 ><img
                   src="assets/site-tknscrim.png"
                   alt="TK'N SCRIM公式サイトのスクリーンショット"
-                /><span>OPEN SITE ↗</span></a
+                  loading="lazy"
+                /><span>OPEN SITE</span></a
               >
               <div class="meta">
                 <div>
@@ -485,7 +639,8 @@
                 ><img
                   src="assets/site-kan-official-new.png"
                   alt="KaN Official Siteのスクリーンショット"
-                /><span>OPEN SITE ↗</span></a
+                  loading="lazy"
+                /><span>OPEN SITE</span></a
               >
               <div class="meta">
                 <div>
@@ -507,6 +662,7 @@
                 <img
                   src="assets/site-weiser-portal.png"
                   alt="Weiser Members Portalのダッシュボード"
+                  loading="lazy"
                 /><span>VIEW IMAGE ＋</span>
               </button>
               <div class="meta">
@@ -525,7 +681,6 @@
 
       <section class="single-section fortnite-maps-section" id="fortnite-maps">
         <div class="single-heading fortnite-maps-heading">
-          <p class="label">Fortnite Creative</p>
           <h2>Fortnite Maps</h2>
           <p>制作・公開しているFortniteマップです。</p>
         </div>
@@ -534,7 +689,6 @@
 
       <section class="single-section others-section" id="others">
         <div class="single-heading">
-          <p class="label">その他の制作実績</p>
           <h2>映像・コミュニティ・配信デザイン</h2>
           <p>ジャンルを横断した制作物です。</p>
         </div>
@@ -695,7 +849,13 @@
                   href="https://discord.gg/TVpF8v3zZA"
                   target="_blank"
                   rel="noopener"
-                  >サーバーに参加する ↗</a
+                  ><img
+                    class="discord-mark"
+                    src="assets/icons/discord.svg"
+                    alt=""
+                    width="20"
+                    height="15"
+                  />サーバーに参加する</a
                 >
               </article>
               <article>
@@ -710,7 +870,13 @@
                   href="https://discord.gg/aacdxK94UQ"
                   target="_blank"
                   rel="noopener"
-                  >サーバーに参加する ↗</a
+                  ><img
+                    class="discord-mark"
+                    src="assets/icons/discord.svg"
+                    alt=""
+                    width="20"
+                    height="15"
+                  />サーバーに参加する</a
                 >
               </article>
               <article>
@@ -738,7 +904,6 @@
 
       <section class="single-section request-section" id="request">
         <div class="single-heading">
-          <p class="label">制作のご相談・料金確認・ご依頼</p>
           <h2>ご依頼について</h2>
           <p class="request-summary">
             <span class="fixed-line"
@@ -751,7 +916,7 @@
         <div class="request-guide">
           <div class="request-guide-intro">
             <h3>
-              <span class="fixed-line">内容が決まっていなくても、</span
+              <span class="fixed-line">内容が決まっていなくても</span
               ><span class="fixed-line">まずはご相談ください。</span>
             </h3>
             <p class="request-guide-copy">
@@ -797,7 +962,9 @@
                 <span>Discord Server</span
                 ><b>コミュニティサーバー、イベントサーバー</b>
               </li>
-              <li><span>System / Custom</span><b>システム開発・カスタム制作</b></li>
+              <li>
+                <span>System / Custom</span><b>システム開発・カスタム制作</b>
+              </li>
             </ul>
           </div>
           <div class="request-pricing">
@@ -840,7 +1007,9 @@
                 <dd>要相談</dd>
               </div>
             </dl>
-            <p class="request-pricing-note">※内容に応じて料金が変動する場合があります。</p>
+            <p class="request-pricing-note">
+              ※内容に応じて料金が変動する場合があります。
+            </p>
           </div>
           <div class="request-external">
             <div>
@@ -852,25 +1021,45 @@
               class="btn btn-c"
               target="_blank"
               rel="noopener"
-              >依頼フォームを開く<i
-                class="fas fa-arrow-circle-right fa-position-right"
-                aria-hidden="true"
-              ></i
-            ></a>
+              >依頼フォームを開く</a
+            >
           </div>
         </div>
       </section>
     </main>
 
     <footer>
-      <div class="footer-y"></div>
       <div>
-        <h2>ご依頼をお待ちしております</h2>
-        <small></small>
+        <h2>制作のご相談は、<br />ご依頼ページから。</h2>
+        <a href="#request">ご依頼について</a>
       </div>
       <nav>
-        <a href="https://x.com/KaN_Stream4">X ↗</a
-        ><a href="https://discord.gg/aacdxK94UQ">Discord ↗</a>
+        <a
+          class="footer-x"
+          href="https://x.com/KaN_Stream4"
+          aria-label="XでKaNを見る"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 512 512"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. -->
+            <path
+              d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"
+            />
+          </svg>
+        </a>
+        <a href="https://discord.gg/aacdxK94UQ">
+          <img
+            class="discord-mark"
+            src="assets/icons/discord.svg"
+            alt=""
+            width="22"
+            height="17"
+          />Discord
+        </a>
       </nav>
       <p>© 2026 KaN's Portfolio. ALL RIGHTS RESERVED.</p>
     </footer>
@@ -878,7 +1067,7 @@
       href="#top"
       class="btn btn--circle btn--circle-c btn--shadow page-top"
       aria-label="ページ上部へ戻る"
-      ><i class="fas fa-arrow-up" aria-hidden="true">↑</i></a
+      >TOP</a
     >
     <dialog id="lightbox">
       <button aria-label="閉じる">閉じる ×</button>

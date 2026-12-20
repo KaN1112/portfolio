@@ -1,0 +1,4 @@
+Lobster Regular
+Source: https://github.com/google/fonts/tree/main/ofl/lobster
+Font: https://github.com/google/fonts/blob/main/ofl/lobster/Lobster-Regular.ttf
+License: SIL Open Font License 1.1 (OFL-Lobster.txt)

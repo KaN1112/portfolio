@@ -1,0 +1,9 @@
+CLIP STUDIO PAINT icon (clip-studio-paint.png)
+Source: https://www.clipstudio.net/ja/gallery/press-assets/
+Asset: https://www.clipstudio.net/view/img/common/logo/press-assets/ClipStudioPaint_logo.zip
+Guidelines: https://www.clipstudio.net/view/img/common/logo/press-assets/CSP_app_ver_VI_Guide_JA.pdf
+Credit: 画像提供：セルシス
+
+Wondershare Filmora icon (filmora.svg)
+Source: https://github.com/simple-icons/simple-icons/blob/develop/icons/wondersharefilmora.svg
+License: CC0 1.0 Universal (SIMPLE-ICONS-LICENSE.md)
