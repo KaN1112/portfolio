@@ -404,7 +404,8 @@ header nav a:last-of-type::after {
   object-fit: contain;
 }
 .skill-tags .skill-tag-clip-studio {
-  min-height: 48px;
+  min-height: 42px;
+  padding-block: 2px;
 }
 .skill-tags .skill-tag-clip-studio img {
   width: 36px;
